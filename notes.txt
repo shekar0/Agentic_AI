@@ -1,0 +1,120 @@
+1.Research Agent
+
+Responsible for:
+
+Monitoring AI ecosystem
+
+Using NewsAPI tool
+
+Gathering structured raw updates
+
+2.Summarizer / Report Agent
+
+Responsible for:
+
+Taking research output
+
+Structuring into executive-level report
+
+Categorizing clearly
+
+Bullet insights
+
+Source references
+
+3️⃣ URL-Grounded QA Agent (NotebookLM Style)
+
+Responsible for:
+
+Answering strictly from stored source
+
+No hallucination
+
+No outside knowledge
+
+Explicit refusal if info not present
+
+1️⃣ Research Task
+
+Purpose:
+
+Instruct Research Agent to use search tool
+
+Define what topics to monitor
+
+Enforce structured raw output
+Prepare input for report task
+
+2️⃣ Report Generation Task
+
+Purpose:
+
+Take research output
+
+Categorize into executive report
+
+Clean structure
+
+Bullet insights
+
+Source references preserved
+
+This uses context chaining from research task.
+
+3️⃣ URL Grounded QA Task
+
+Purpose:
+
+Strictly answer from stored source content
+
+No external knowledge
+
+No hallucination
+
+Clear refusal if not found
+
+1️⃣ Memory Service (Conversations + Reports)
+
+Responsible for:
+
+Saving conversations
+
+Retrieving past conversations
+
+Saving reports
+
+2️⃣ Source Service (NotebookLM-style URL Storage)
+
+Responsible for:
+
+Saving URL content into SQLite
+
+Retrieving saved URLs
+
+Fetching content for QA
+
+3️⃣ Report Service (Research + Report Crew)
+
+Responsible for:
+
+Creating agents dynamically (based on selected model)
+
+Creating tasks
+
+Executing Crew
+
+Saving report
+
+Saving conversation
+
+4️⃣ Source QA Service (Grounded Answering)
+
+Responsible for:
+
+Creating URL QA agent
+
+Creating task
+
+Running Crew
+
+Saving conversation

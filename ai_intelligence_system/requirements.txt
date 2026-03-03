@@ -1,0 +1,8 @@
+crewai[google-genai]
+streamlit
+requests
+trafilatura
+python-dotenv
+faiss-cpu 
+numpy
+google-generativeai
